@@ -1,1 +1,1 @@
-Please click [here](https://github.com/petuum/bosen/wiki) to view the Petuum STRADS documentation
+[Please click here for the Petuum STRADS documentation](https://github.com/petuum/bosen/wiki)
